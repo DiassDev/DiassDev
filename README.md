@@ -24,7 +24,7 @@
 
 ---
 
-### 💻 Tech Stack
+### 💻 Eu trabalho com
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,py,html,css,nodejs,git,github" alt="Tech Stack Icons" />
