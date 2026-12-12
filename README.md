@@ -48,7 +48,7 @@
 ---
 
 
-### ✍️ Random Dev Quot
+### ✍️ Random Dev Quote
 
 > *"Todo programador que se preze deveria ser pragmático!"*
 >
