@@ -1,6 +1,6 @@
 <h1 align="center">Olá 👋 Eu sou o DiassDev!</h1>
 
-<h3 align="center">Engenharia de software + Desenvolvedor fullstack</h3>
+<h3 align="center">Engenheiro de software + Desenvolvedor fullstack</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;React+%26+Next.js+Enthusiast;Building+Pragmatic+Solutions" alt="Typing SVG" />
